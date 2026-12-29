@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kurczak z urwaną głową, przyszyta na szwy, z nożem do masła w skrzydle — grafika SVG i PNG do pobrania."
+    />
+    <meta name="theme-color" content="#0a0d18" />
+    <title>Kurczak z Przyszyta Głową — grafika</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='13' r='8' fill='%23fff6e6' stroke='%232c213a' stroke-width='1.8'/%3E%3Cpath d='M14.5 12 L22 13.6 L14.5 16 Z' fill='%23f0952e' stroke='%232c213a' stroke-width='1.4'/%3E%3Cpath d='M7.5 6 Q7 3.4 9.4 4.6 Q10.2 2.4 12 4.2 Q13.8 2.6 14.6 5.6 Z' fill='%23e8455a' stroke='%232c213a' stroke-width='1.4'/%3E%3Cpath d='M6.5 18 L9 20.6 M9.8 17.4 L12 20' fill='none' stroke='%23e8455a' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 28px 18px;
+        font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+        color: #eef1ff;
+        background:
+          radial-gradient(1100px 700px at 12% -10%, #2b2b66 0%, transparent 62%),
+          radial-gradient(900px 620px at 92% 4%, #103b49 0%, transparent 58%),
+          linear-gradient(165deg, #0a0d18 0%, #131a2e 55%, #0a0d18 100%);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(20px, 4vw, 30px);
+        font-weight: 800;
+        letter-spacing: 0.02em;
+        color: #ffb264;
+      }
+
+      .rama {
+        width: min(86vw, 420px);
+        padding: 18px 18px 10px;
+        border-radius: 22px;
+        border: 1px solid rgba(255, 178, 100, 0.3);
+        background: linear-gradient(160deg, rgba(26, 32, 64, 0.72), rgba(16, 21, 44, 0.72));
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      .rama img {
+        display: block;
+        width: 100%;
+        height: auto;
+        filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.45));
+      }
+
+      .pobierz {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      a.btn {
+        display: inline-block;
+        padding: 11px 22px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 15px;
+        text-decoration: none;
+        transition: transform 0.12s;
+      }
+
+      a.btn:hover {
+        transform: translateY(-1px);
+      }
+
+      a.btn--svg {
+        color: #231226;
+        background: linear-gradient(180deg, #ffc27e, #ff8a3d);
+        box-shadow: 0 10px 24px rgba(255, 138, 61, 0.35);
+      }
+
+      a.btn--png {
+        color: #cfd6f2;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      p.stopka {
+        margin: 0;
+        max-width: 560px;
+        color: #8e97bf;
+        font-size: 13.5px;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kurczak z Przyszyta Głową</h1>
+      <div class="rama">
+        <img
+          src="kurczak.svg"
+          alt="Kurczak z urwaną głową przyszyta czerwonymi szwami, trzymający w skrzydle nóż do masła"
+          width="320"
+          height="400"
+        />
+      </div>
+      <div class="pobierz">
+        <a class="btn btn--svg" href="kurczak.svg" download>Pobierz SVG</a>
+        <a class="btn btn--png" href="kurczak.png" download>Pobierz PNG</a>
+      </div>
+      <p class="stopka">Grafika wektorowa (SVG, przezroczyste tło) oraz wersja PNG 1024×1280.</p>
+    </main>
+  </body>
+</html>
